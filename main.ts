@@ -12,8 +12,8 @@ const OUT = "/output/entry.txt";
 // The answer, beat by beat: the verdict first, then three waters
 // with three different fates, then the twist.
 const PARTS = [
-  "Tidak sama: air hujan gratis, air galon bayar, air mata asin",
-  "— beda nasib, beda harga, padahal molekulnya sama.",
+  "Tidak sama: air sumur gratis, air galon bayar, air mata asin",
+  "— tapi air sebotol di bandara harganya lebih mahal dari bensin seliter.",
 ];
 const LINE = PARTS.join(" ");
 
